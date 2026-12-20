@@ -5,7 +5,7 @@
      clients.claim，通知所有頁面；背景中的舊頁面直接帶到新版
    ‧ fetch：HTML／JS／JSON／CSS 網路優先（no-cache），離線才用快取；圖片等快取優先；
      version.json 永遠 no-store；影音與 Range 請求不攔截；範圍外（其他 App）與跨網域不碰 */
-var VER = '1.1.1-up1103-xz1103-pn1220';
+var VER = '1.1.1-up1103-xz1103-pn1220-gn1220';
 var PFX = 'chendu321-sc-';
 var V = PFX + VER;
 var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./favicon-32.png", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./upd321.js", "./xz2.js"];
